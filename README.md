@@ -54,7 +54,7 @@ A simple **real-time 1:1 chat app** built with **React Native (frontend)** and *
 
 ### Go to the project directory
 ```bash
-  cd 
+  cd Chat-App
 ```
 
 ### Install dependencies
